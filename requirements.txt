@@ -1,0 +1,11 @@
+python-dotenv
+requests
+python-multipart
+pypdf
+fastapi
+uvicorn
+langchain-ollama
+langchain-community
+langchain-chroma
+langgraph 
+python-pptx
