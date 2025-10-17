@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import api from "../Api";
 
@@ -23,7 +22,6 @@ function JobDescription() {
       setSpinner(false);
     }
   };
-
 
   const handleDownload = () => {
     // Use the full backend URL to avoid React Router 404
@@ -56,13 +54,22 @@ function JobDescription() {
         </button>
         {spinner && <p className="text-white text-center mt-2">Generating your presentation. This may take up to a minute...</p>}
         {pptReady && (
-          <button
-            type="button"
-            onClick={handleDownload}
-            className="bg-green-600 hover:bg-green-700 text-white font-semibold px-4 py-2 rounded mt-4 shadow"
-          >
-            Download PowerPoint
-          </button>
+          <>
+            <button
+              type="button"
+              onClick={handleDownload}
+              className="bg-green-600 hover:bg-green-700 text-white font-semibold px-4 py-2 rounded mt-4 shadow"
+            >
+              Download PowerPoint
+            </button>
+            <button
+              type="button"
+              onClick={() => window.location.href = "/"}
+              className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded mt-4 shadow ml-4"
+            >
+              Back to Home
+            </button>
+          </>
         )}
         {error && <p className="text-red-400 text-center mt-4 font-semibold">{error}</p>}
       </form>

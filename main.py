@@ -61,8 +61,8 @@ app.add_middleware(
 )
 
 
-llm = ChatOllama(model="llama3.2")
-embeddings = OllamaEmbeddings(model="mxbai-embed-large")
+llm = ChatOllama(model="llama3.2", temperature=0, base_url="http://ollama:11434")
+embeddings = OllamaEmbeddings(model="mxbai-embed-large", base_url="http://ollama:11434")
 vector_space = Chroma(
     collection_name="documents",
     embedding_function=embeddings,

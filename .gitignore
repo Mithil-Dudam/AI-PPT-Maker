@@ -1,3 +1,5 @@
+# Ignore all node_modules folders recursively
+**/node_modules/
 # Environment variables
 .env
 
@@ -27,6 +29,10 @@ cv_summary.json
 job_description.txt
 generated_slides.pptx
 slides_content.txt
+
+
+# Node.js dependencies
+node_modules/
 
 # Data folder 
 data/

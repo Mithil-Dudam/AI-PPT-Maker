@@ -33,7 +33,7 @@ function Home() {
   return (
     <div className="min-h-screen w-full bg-gradient-to-br from-black via-gray-900 to-red-950 flex flex-col items-center justify-center">
       <h1 className="text-6xl font-extrabold text-white drop-shadow-lg tracking-tight mb-10 mt-10 text-center">
-        <span className="border-b-4 border-red-600 pb-2 px-4 rounded">Local RAG Assistant</span>
+        <span className="border-b-4 border-red-600 pb-2 px-4 rounded">AI PPT Maker</span>
       </h1>
       <div className="bg-black/80 border border-red-900 rounded-2xl shadow-2xl p-10 w-full max-w-xl flex flex-col gap-6 animate-fade-in">
         <label className="block text-white text-lg font-semibold mb-2">Upload PDF</label>
@@ -63,7 +63,7 @@ function Home() {
           disabled={spinner || !file}
           style={spinner ? { opacity: 0.6, cursor: 'not-allowed' } : {}}
         >
-          {spinner ? "Processing..." : "Upload & Create Vector DB"}
+          {spinner ? "Processing..." : "Upload"}
         </button>
         {error && <p className="text-red-400 text-center mt-4 font-semibold">{error}</p>}
         {spinner && (
